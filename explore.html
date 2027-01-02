@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>桌面硬件库 | Aivoselo</title><meta name="description" content="筛选桌面显卡与处理器，按功耗或容量排序并收藏感兴趣的型号。">
+<link rel="canonical" href="https://aivoseloai.com/explore.html"><link rel="icon" href="./favicon.svg">
+<link rel="stylesheet" href="./_assets/styles.css"><script defer src="./_assets/app.js"></script><script defer src="./_assets/crypto-pay.js"></script>
+</head>
+<body><header><div class="wrap bar"><a href="./index.html"><img src="./_assets/brand-logo.svg" width="157" alt="Aivoselo"></a>
+<nav id="menu"><a href="./index.html" >首页</a><a href="./explore.html" aria-current="page">硬件库</a><a href="./index.html#power" >功耗估算</a><a href="./index.html#guide" >选购指南</a></nav>
+<div class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="search" placeholder="搜索硬件" aria-label="搜索硬件" autocomplete="off"><kbd>/</kbd><div id="hits" hidden></div></div>
+<button id="saved" aria-label="我的收藏"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3 6.5 7 1-5 5 1 7-6-3.5L6 21.5l1-7-5-5 7-1Z"/></svg><span>我的收藏</span></button>
+<button id="toggle" aria-expanded="false" aria-label="导航菜单" aria-controls="menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button></div></header>
+<main class="wrap"><section><h1>桌面硬件库</h1><p>按类别筛选，点击型号查看完整规格或加入对比。</p>
+<div class="filters"><select id="category" aria-label="类别"><option value="gpu">显卡</option><option value="cpu">处理器</option></select><input id="filter" type="search" placeholder="输入品牌或型号" aria-label="筛选型号"><select id="sort" aria-label="排序"><option value="default">默认顺序</option><option value="low">功耗从低到高</option><option value="high">功耗从高到低</option></select></div>
+<p id="count" aria-live="polite"></p><div class="cards" id="library"></div></section><section><h2>如何阅读参数</h2><p>显卡列出所选版本的显存容量、类型和板卡功耗。处理器列出物理核心、线程、最高加速频率和设计热功耗。同类产品按标称瓦数排序，顺序不代表游戏性能。</p></section></main>
+<footer><div class="wrap foot"><div><a href="./index.html"><img src="./_assets/brand-logo.svg" width="157" alt="Aivoselo"></a><p>硬件规格查询与装机对比工具</p><small>© 2027 Aivoselo · aivoseloai.com</small></div>
+<div><b>对比工具</b><a href="./index.html#gpu">显卡对比</a><a href="./index.html#cpu">处理器对比</a><a href="./index.html#power">功耗估算</a></div>
+<div><b>硬件资料</b><a href="./explore.html">硬件库</a><a href="./index.html#guide">选购指南</a><a href="./index.html#faq">常见问题</a></div>
+<div><b>Aivoselo</b><a href="./about.html">关于我们</a><a href="./privacy.html">隐私说明</a></div></div></footer>
+<dialog aria-labelledby="dt"><button id="close" aria-label="关闭">×</button><h2 id="dt"></h2><div id="content"></div></dialog></body></html>

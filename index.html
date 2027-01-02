@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>显卡与处理器对比 | Aivoselo</title><meta name="description" content="使用 Aivoselo 查询桌面显卡与处理器规格，比较显存、核心数与功耗，估算装机负载。">
+<link rel="canonical" href="https://aivoseloai.com/"><link rel="icon" href="./favicon.svg">
+<link rel="stylesheet" href="./_assets/styles.css"><script defer src="./_assets/app.js"></script><script defer src="./_assets/crypto-pay.js"></script>
+</head>
+<body><header><div class="wrap bar"><a href="./index.html"><img src="./_assets/brand-logo.svg" width="157" alt="Aivoselo"></a>
+<nav id="menu"><a href="./index.html" aria-current="page">首页</a><a href="./explore.html" >硬件库</a><a href="./index.html#power" >功耗估算</a><a href="./index.html#guide" >选购指南</a></nav>
+<div class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="search" placeholder="搜索硬件" aria-label="搜索硬件" autocomplete="off"><kbd>/</kbd><div id="hits" hidden></div></div>
+<button id="saved" aria-label="我的收藏"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3 6.5 7 1-5 5 1 7-6-3.5L6 21.5l1-7-5-5 7-1Z"/></svg><span>我的收藏</span></button>
+<button id="toggle" aria-expanded="false" aria-label="导航菜单" aria-controls="menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button></div></header>
+<main class="wrap">
+<section class="hero" id="compare"><img class="board" src="./_assets/board.svg" alt="">
+<h1>显卡与处理器对比</h1><p>查询硬件规格，比较关键参数，找到适合你的装机方案。</p>
+<div class="tabs"><button data-mode="gpu" aria-pressed="true"><img alt="" src="./_assets/gpu.svg">显卡</button><button data-mode="cpu" aria-pressed="false"><img alt="" src="./_assets/cpu.svg">处理器</button><button data-mode="power" aria-pressed="false"><img alt="" src="./_assets/power.svg">功耗估算</button></div><div class="panel" id="panel"></div></section>
+<section><div class="heading"><h2>热门显卡</h2><a href="./explore.html#gpu">查看全部 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div><div class="cards" id="gpuList"></div></section><section><div class="heading"><h2>热门处理器</h2><a href="./explore.html#cpu">查看全部 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div><div class="cards" id="cpuList"></div></section>
+<section id="guide"><h2>硬件选购指南</h2><div class="guides">
+<article><em>01 / 显卡</em><h3>先看显示器，再选显卡</h3><p>从桌上的显示器开始。4K 画面的像素数是 1080p 的四倍，实际渲染压力还取决于特效与画质。记录常玩游戏、目标帧率和可接受的画质，再比较相同条件下的测试结果。对喜欢高分辨率材质包的玩家来说，显存余量也值得单独核对。</p></article>
+<article><em>02 / 处理器</em><h3>按日常任务分配预算</h3><p>如果你常剪视频，可以拿一段熟悉的素材，分别记录时间线预览和最终导出的耗时。预览卡顿可能与解码支持有关，导出则可能受多核能力影响。升级处理器前，把主板插槽、固件支持、内存类型和散热器扣具一起列入核对清单。</p></article>
+<article><em>03 / 整机</em><h3>给散热和走线留出空间</h3><p>先量机箱从后挡板到前风扇之间的距离，安装水冷排时还要扣掉冷排的厚度。除了显卡长度，也要核对它占用的插槽数量和侧板到供电插口的间隙。最后用功耗估算工具检查负载，单独为硬盘、风扇和扩展卡留出预算。</p></article></div></section>
+<section><h2>装机对比实例</h2>
+<div class="guides">
+<article><h3>同为 16 GB，如何选？</h3><p>RTX 5070 Ti 和 RX 9070 XT 拥有相同容量的显存，板卡功耗只差 4 W。若你用电脑做三维渲染，可以先查常用渲染器支持哪些加速方式，再看自己的项目能否完整放进显存。只比较容量，很容易忽略软件支持对工作效率的影响。</p><button data-pair="g3,g2">对比两款显卡 →</button></article>
+<article><h3>小机箱能否沿用原电源？</h3><p>从 RTX 5060 升到 RTX 5070，按参考规格计算，显卡部分的功耗预算增加了 105 W。先把这个差额记下来，再去核对现有电源的额定输出、供电插头以及机箱风道。若机箱只能安装双槽卡，还需要在零售商页面确认具体厚度。</p><button data-pair="g8,g5">查看升级差异 →</button></article>
+<article><h3>八核处理器怎么选散热？</h3><p>Ryzen 7 9700X 和 9800X3D 都有八个物理核心和十六个线程，但设计热功耗相差 55 W。如果你正在组装一台放在桌面的静音电脑，可以优先查找同款散热器在持续负载下的噪声测试，并留意测试环境温度和风扇转速。</p><button data-pair="c3,c2">对比两款处理器 →</button></article>
+</div></section><section id="faq"><h2>常见问题</h2><details><summary>如何比较两款显卡或处理器？</summary><p>先在页面顶部切换硬件类型，再分别打开左、右选择框。输入型号里的数字就可以缩小范围。例如输入 5070，可以同时看到标准版和 Ti 版。选好两个不同型号，点击「开始对比」，就能在同一张表中逐项核对参数。</p></details><details><summary>为什么同一个显卡型号会有不同的显存容量？</summary><p>厂商可能为同一个图形芯片搭配不同容量的显存。这里展示的是卡片上标明的版本，例如 RTX 5060 Ti 选用 16 GB 版。比价时要核对完整商品名称、容量与散热器尺寸，尤其要留意零售页面的默认选项。</p></details><details><summary>显存更大，玩游戏就会更流畅吗？</summary><p>高分辨率纹理、光线追踪和大型场景都可能占用更多显存。显存不足时，系统可能频繁调入素材，导致画面停顿。容量足够之后，帧率还会受芯片算力、带宽、处理器以及游戏引擎影响。建议在相同画质和分辨率下查看实测帧时间。</p></details><details><summary>处理器核心越多越适合游戏吗？</summary><p>游戏主线程的速度、缓存命中率和内存延迟都会影响表现。多核心更适合能同时分配大量任务的工作，例如渲染、压缩和编译。如果你边玩边直播，还需要考虑编码器使用的是处理器还是显卡。</p></details><details><summary>功耗估算可以直接当作电源购买建议吗？</summary><p>估算将显卡标称板卡功耗、处理器设计热功耗和其他部件预算相加。处理器加速、显卡瞬时峰值和超频都可能使实际负载更高。购买前请核对整卡厂商的电源要求，并确认电源接口数量和线材规格。</p></details><details><summary>为什么找不到笔记本电脑里的同名型号？</summary><p>当前硬件库只收录精选桌面型号。移动版即使名称相近，芯片配置、散热空间和可用功耗也可能相差很大。查询笔记本时，应以整机型号、厂商公布的功耗范围和对应散热模式下的测试结果为准。</p></details><details><summary>收藏的型号会同步到其他设备吗？</summary><p>收藏保存在当前浏览器里。更换设备、切换浏览器配置或清除站点数据后，列表不会自动跟随。你可以从右上角打开收藏，查看型号详情或移除条目。</p></details></section></main>
+<footer><div class="wrap foot"><div><a href="./index.html"><img src="./_assets/brand-logo.svg" width="157" alt="Aivoselo"></a><p>硬件规格查询与装机对比工具</p><small>© 2027 Aivoselo · aivoseloai.com</small></div>
+<div><b>对比工具</b><a href="./index.html#gpu">显卡对比</a><a href="./index.html#cpu">处理器对比</a><a href="./index.html#power">功耗估算</a></div>
+<div><b>硬件资料</b><a href="./explore.html">硬件库</a><a href="./index.html#guide">选购指南</a><a href="./index.html#faq">常见问题</a></div>
+<div><b>Aivoselo</b><a href="./about.html">关于我们</a><a href="./privacy.html">隐私说明</a></div></div></footer>
+<dialog aria-labelledby="dt"><button id="close" aria-label="关闭">×</button><h2 id="dt"></h2><div id="content"></div></dialog></body></html>

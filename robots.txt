@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aivoseloai.com/sitemap.xml
